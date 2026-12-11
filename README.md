@@ -1,3 +1,5 @@
+[![vasilistotskas's Nuxter profile](https://nuxt.com/nuxters/vasilistotskas/card.png)](https://nuxt.com/nuxters/vasilistotskas)
+
 # Hey there! 👋🚀
 
 I'm **Vasilis**, a Fullstack Developer with a *deep-seated passion* for all things tech! 🖥️✨ My journey began with a childlike curiosity about the inner workings of computers, and this fascination has blossomed into over **six years** of professional experience in the web development arena.
